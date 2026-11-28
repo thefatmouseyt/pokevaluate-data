@@ -2,7 +2,7 @@ name: Jumelles des cartes (anglais ↔ japonais)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "43 5 * * 1"   # chaque lundi, après les empreintes : nouvelles cartes du catalogue
+    - cron: "43 5 * * *"   # chaque jour, après les empreintes : nouvelles cartes du catalogue
 permissions:
   contents: write
 jobs:
