@@ -4,7 +4,7 @@
   "amounts": [
    "$39"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-01"
  },
  "TAG": {
   "url": "https://help.taggrading.com/en/articles/10692075-what-are-tag-s-available-grading-services",
@@ -20,7 +20,7 @@
    "$59.95",
    "$79.95"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-01"
  },
  "CCC": {
   "url": "https://cccgrading.com/en/prices",
@@ -46,6 +46,6 @@
    "9€",
    "€101"
   ],
-  "checked": "2026-11-07"
+  "checked": "2026-12-01"
  }
 }
