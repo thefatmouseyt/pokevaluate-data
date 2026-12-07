@@ -3,8 +3,6 @@ on:
   workflow_dispatch:
     inputs:
       calls: { description: "Nombre maximal d'appels eBay", default: '3000' }
-  schedule:
-    - cron: "37 6 * * *"
 permissions:
   contents: write
   id-token: write

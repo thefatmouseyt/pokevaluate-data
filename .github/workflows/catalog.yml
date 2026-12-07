@@ -1,7 +1,6 @@
 name: Copie contrôlée du catalogue
 on:
   # chaque nuit avant le relevé des cotes (02:41 UTC), et l'après-midi
-  schedule: [{ cron: '11 2,14 * * *' }]
   workflow_dispatch:
 permissions: { id-token: write, contents: write }
 concurrency: { group: catalog, cancel-in-progress: false }

@@ -1,7 +1,6 @@
 name: Correspondance cartes françaises
 on:
   # chaque nuit : les nouvelles cartes françaises (TCGdex) reliées au catalogue dès leur sortie
-  schedule: [{ cron: "11 4 * * *" }]
   workflow_dispatch:
 permissions:
   contents: write

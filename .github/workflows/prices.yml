@@ -1,7 +1,5 @@
 name: Relevé quotidien des cotes
 on:
-  schedule:
-    - cron: '41 2 * * *'
   workflow_dispatch:
     inputs:
       max_bulk: { description: 'Cartes du catalogue', default: '150000' }

@@ -1,8 +1,6 @@
 name: Index du scan (reconnaissance d'image)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "13 7 * * *"   # chaque jour, après les empreintes : nouvelles cartes du catalogue
 permissions:
   contents: write
 jobs:

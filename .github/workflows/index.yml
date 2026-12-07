@@ -1,8 +1,6 @@
 name: Empreintes des cartes
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 3 * * *"   # chaque jour : nouvelles cartes du catalogue (sorties prises en compte le jour même)
 permissions:
   contents: write
 jobs:

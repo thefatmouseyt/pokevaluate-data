@@ -1,7 +1,6 @@
 name: Cartes françaises (cotes et historique)
 on:
   # chaque jour : cote de toutes les cartes françaises, puis historique 1 an des cartes pas encore complétées
-  schedule: [{ cron: '37 11 * * *' }]
   workflow_dispatch:
     inputs:
       max_req: { description: 'Requêtes PokeTrace maximum (par robot)', default: '8000' }

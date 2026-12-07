@@ -1,7 +1,6 @@
 name: Cartes françaises (coefficient édition française)
 on:
   # chaque jour avant le relevé des cotes françaises (11:37)
-  schedule: [{ cron: '47 3 * * *' }]
   workflow_dispatch:
     inputs:
       max_req: { description: 'Requêtes PokeTrace maximum', default: '8000' }

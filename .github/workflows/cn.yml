@@ -1,7 +1,6 @@
 name: Cartes chinoises (Cardmarket)
 on:
   # chaque jour après le relevé de nuit : liste, cotes du jour et historique 1 an des cartes chinoises
-  schedule: [{ cron: '23 8 * * *' }]
   workflow_dispatch:
     inputs:
       max_req: { description: 'Requêtes PokeTrace maximum', default: '15000' }
