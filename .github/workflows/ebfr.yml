@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       calls: { description: "Nombre maximal d'appels eBay", default: '3000' }
+      grcalls: { description: "Appels eBay pour les cartes gradées EN/JP", default: '800' }
 permissions:
   contents: write
   id-token: write
@@ -22,9 +23,14 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/prices/ebfr.mjs
         env: { MAX_CALLS: "${{ github.event.inputs.calls || '3000' }}" }
+      # cartes gradées anglaises et japonaises : marché européen (annonces eBay.fr PSA 10)
+      - run: node tools/prices/ebgr.mjs
+        continue-on-error: true
+        env: { GR_CALLS: "${{ github.event.inputs.grcalls || '800' }}" }
       - name: Publier
         run: |
           git config user.name "pokevaluate-bot"; git config user.email "noreply@github.com"
-          git add index/ebayfr.json
+          git add index/ebayfr.json; [ -f index/ebaygr.json ] && git add index/ebaygr.json
           git diff --cached --quiet || (git commit -qm "Annonces eBay.fr" && git pull --rebase -q && git push -q)
           curl -s "https://purge.jsdelivr.net/gh/thefatmouseyt/pokevaluate-data@main/index/ebayfr.json" > /dev/null || true
+          curl -s "https://purge.jsdelivr.net/gh/thefatmouseyt/pokevaluate-data@main/index/ebaygr.json" > /dev/null || true
