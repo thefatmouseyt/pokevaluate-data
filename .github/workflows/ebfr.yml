@@ -4,6 +4,7 @@ on:
     inputs:
       calls: { description: "Nombre maximal d'appels eBay", default: '3000' }
       grcalls: { description: "Appels eBay pour les cartes gradées EN/JP", default: '800' }
+      grfirst: { description: "Cartes gradées à relever en premier (identifiants du catalogue)", default: '' }
 permissions:
   contents: write
   id-token: write
@@ -26,7 +27,7 @@ jobs:
       # cartes gradées anglaises et japonaises : marché européen (annonces eBay.fr PSA 10)
       - run: node tools/prices/ebgr.mjs
         continue-on-error: true
-        env: { GR_CALLS: "${{ github.event.inputs.grcalls || '800' }}" }
+        env: { GR_CALLS: "${{ github.event.inputs.grcalls || '800' }}", GR_FIRST: "${{ github.event.inputs.grfirst }}" }
       - name: Publier
         run: |
           git config user.name "pokevaluate-bot"; git config user.email "noreply@github.com"
