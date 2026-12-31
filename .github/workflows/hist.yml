@@ -26,7 +26,7 @@ jobs:
       - run: npm i --no-save playwright@1.48.2 && (npx playwright install --with-deps chromium || (sleep 60 && npx playwright install --with-deps chromium) || npx playwright install chromium)
       - run: node tools/prices/hist.mjs
         env:
-          MAX_REQ: ${{ github.event.inputs.max_req || '50' }}
+          MAX_REQ: ${{ github.event.inputs.max_req || '20' }}
           SHARD: ${{ matrix.shard }}
           SHARDS: 3
           ONLY: ${{ github.event.inputs.only || '' }}
