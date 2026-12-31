@@ -22,7 +22,7 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/prices/cn.mjs
         env:
-          MAX_REQ: ${{ github.event.inputs.max_req || '15000' }}
+          MAX_REQ: ${{ github.event.inputs.max_req || '1200' }}
       - run: |
           git config user.name "pokevaluate-bot"; git config user.email "noreply@github.com"
           git add index/cn.json 2>/dev/null || true

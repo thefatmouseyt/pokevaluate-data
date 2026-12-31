@@ -22,7 +22,7 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/prices/frlang.mjs
         env:
-          MAX_REQ: ${{ github.event.inputs.max_req || '8000' }}
+          MAX_REQ: ${{ github.event.inputs.max_req || '2600' }}
       - run: |
           git config user.name "pokevaluate-bot"; git config user.email "noreply@github.com"
           git add index/frlang.json index/gradedfr.json 2>/dev/null || true

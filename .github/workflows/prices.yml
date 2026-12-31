@@ -27,8 +27,8 @@ jobs:
       - run: node tools/prices/run.mjs
         env:
           MAX_BULK: ${{ github.event.inputs.max_bulk || '150000' }}
-          MAX_PT: ${{ github.event.inputs.max_pt || '7000' }}
-          MAX_REFINE: ${{ github.event.inputs.max_refine || '14000' }}
+          MAX_PT: ${{ github.event.inputs.max_pt || '2200' }}
+          MAX_REFINE: ${{ github.event.inputs.max_refine || '1800' }}
           MAX_TRACKED: ${{ github.event.inputs.max_tracked || '3000' }}
       # battement de fin (réussi ou non) : santé de l'app et alertes à l'administrateur
       - if: always()
