@@ -3,7 +3,7 @@ on:
   # chaque jour après le relevé de nuit : liste, cotes du jour et historique 1 an des cartes chinoises
   workflow_dispatch:
     inputs:
-      max_req: { description: 'Requêtes PokeTrace maximum', default: '15000' }
+      max_req: { description: 'Requêtes PokeTrace maximum', default: '1200' }
 permissions: { id-token: write, contents: write }
 concurrency: { group: cn, cancel-in-progress: false }
 jobs:

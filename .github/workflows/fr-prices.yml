@@ -3,7 +3,7 @@ on:
   # chaque jour : cote de toutes les cartes françaises, puis historique 1 an des cartes pas encore complétées
   workflow_dispatch:
     inputs:
-      max_req: { description: 'Requêtes PokeTrace maximum (par robot)', default: '8000' }
+      max_req: { description: 'Requêtes PokeTrace maximum (par robot)', default: '500' }
       limit: { description: 'Essai : nombre de cartes par robot (0 = toutes)', default: '0' }
 permissions: { id-token: write, contents: read }
 concurrency: { group: frp, cancel-in-progress: false }

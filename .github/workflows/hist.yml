@@ -4,7 +4,7 @@ on:
   # du quota du jour ; chaque passage s'arrête dès que le plafond du robot est atteint (erreur « cap »)
   workflow_dispatch:
     inputs:
-      max_req: { description: 'Requêtes PokeTrace maximum (par robot)', default: '17000' }
+      max_req: { description: 'Requêtes PokeTrace maximum (par robot)', default: '20' }
       only: { description: 'Identifiants catalogue à traiter tout de suite (séparés par des virgules)', default: '' }
 permissions: { id-token: write, contents: read }
 concurrency: { group: hist, cancel-in-progress: false }

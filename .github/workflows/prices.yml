@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       max_bulk: { description: 'Cartes du catalogue', default: '150000' }
-      max_pt: { description: 'Pages PokeTrace (essai : petit nombre)', default: '7000' }
-      max_refine: { description: 'Cotes affinées', default: '14000' }
+      max_pt: { description: 'Pages PokeTrace (essai : petit nombre)', default: '2200' }
+      max_refine: { description: 'Cotes affinées', default: '1800' }
       max_tracked: { description: 'Cartes suivies', default: '3000' }
 permissions:
   id-token: write
